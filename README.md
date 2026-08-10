@@ -1,2 +1,6 @@
-# amazon-product-sales-analysis
-Excel analysis and interactive dashboard of Amazon product sales data.
+Project Overview
+Objective
+Tools used
+Key analysis
+Dashboard
+Key insights
